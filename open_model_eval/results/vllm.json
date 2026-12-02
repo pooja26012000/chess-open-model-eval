@@ -1,0 +1,130 @@
+{
+ "status": "ran",
+ "server": "vLLM",
+ "gpu": "Tesla T4, 15360 MiB, 580.82.07",
+ "versions": {
+  "vllm": "0.34.0",
+  "torch": "2.14.0",
+  "transformers": "5.22.2",
+  "cuda": "13.0",
+  "gpu": "Tesla T4"
+ },
+ "command": [
+  "/content/vllm-env/bin/vllm",
+  "serve",
+  "/content/merged",
+  "--served-model-name",
+  "chess",
+  "--host",
+  "127.0.0.1",
+  "--port",
+  "8000",
+  "--dtype",
+  "float16",
+  "--max-model-len",
+  "1024",
+  "--gpu-memory-utilization",
+  "0.8",
+  "--generation-config",
+  "vllm",
+  "--no-enable-prefix-caching"
+ ],
+ "startup_seconds": 170.1325716972351,
+ "log_lines": [
+  "(EngineCore pid=2214) INFO 12-01 04:35:55 [cuda.py:549] Using TRITON_ATTN attention backend out of potential backends: ['TRITON_ATTN', 'FLEX_ATTENTION'].",
+  "(EngineCore pid=2214) INFO 12-01 04:36:03 [model_runner.py:441] Model loading took 1.12 GiB memory and 13.584780 seconds",
+  "(EngineCore pid=2214) WARNING 12-01 04:36:03 [topk_topp_sampler.py:126] FlashInfer top-p/top-k sampling unavailable: unsupported compute capability 7.5; falling back. Set VLLM_USE_FLASHINFER_SAMPLER=0 to silence.",
+  "(EngineCore pid=2214) INFO 12-01 04:36:03 [utils.py:419] Using LBNHC KV cache layout.",
+  "(EngineCore pid=2214) INFO 12-01 04:36:49 [gpu_worker.py:795] Available KV cache memory: 10.0 GiB",
+  "(EngineCore pid=2214) WARNING 12-01 04:37:25 [extensible_kv_cache.py:662] gpu_memory_utilization=0.8 caps this instance at 11.65 GiB, keeping 1.76 GiB of free device memory out of the KV cache. The extensible KV cache is sized from the memory measured after warmup and CUDA graph capture, so vLLM's own use needs no headroom below 1.0. Leave gpu_memory_utilization unset unless it leaves room for memory vLLM does not measure: other processes sharing the GPU (including ones that allocate on it later), the CPU on a unified-memory device, weight transfer buffers for weight updates, or a KV connector's own device buffers.",
+  "(EngineCore pid=2214) INFO 12-01 04:37:25 [extensible_kv_cache.py:693] Memory after warmup: 12.57 GiB free, 0.05 GiB committed to the KV cache, 0.32 GiB kept for transient activations (0.3 GiB allocated at peak, 0.32 GiB of torch reservation growth); 1392 KV cache blocks (9.52 GiB) fit within the requested 11.65 GiB. Torch may reserve up to 4.04 GiB.",
+  "(EngineCore pid=2214) INFO 12-01 04:37:25 [kv_cache_utils.py:1168] GPU KV cache size: 89,088 tokens, Maximum concurrency for 1,024 tokens per request: 87.00x",
+  "(EngineCore pid=2214) INFO 12-01 04:37:25 [extensible_kv_cache.py:536] Extended KV cache to 1392 blocks (9.52 GiB)."
+ ],
+ "gpu_memory_before_server_mb": 0,
+ "settings": {
+  "new_tokens": 64,
+  "ignore_eos": true,
+  "temperature": 1.0,
+  "top_k": 10,
+  "requests_per_level": 64
+ },
+ "warmup": [
+  {
+   "concurrent": 1,
+   "requests": 2,
+   "output_tokens": 128,
+   "total_seconds": 1.0500161909999406,
+   "median_latency_s": 0.5240954370000281,
+   "slowest_latency_s": 0.5447821019999992,
+   "output_tokens_per_s": 121.90288216232585,
+   "peak_gpu_memory_mb": 11725
+  },
+  {
+   "concurrent": 8,
+   "requests": 16,
+   "output_tokens": 1024,
+   "total_seconds": 1.829100799999992,
+   "median_latency_s": 0.8952654715000108,
+   "slowest_latency_s": 0.9796316239999214,
+   "output_tokens_per_s": 559.837926920159,
+   "peak_gpu_memory_mb": 11775
+  },
+  {
+   "concurrent": 32,
+   "requests": 64,
+   "output_tokens": 4096,
+   "total_seconds": 4.4518231849999665,
+   "median_latency_s": 2.1928043724999497,
+   "slowest_latency_s": 2.436420376000001,
+   "output_tokens_per_s": 920.0724803718886,
+   "peak_gpu_memory_mb": 11823
+  }
+ ],
+ "results": [
+  {
+   "concurrent": 1,
+   "requests": 64,
+   "output_tokens": 4096,
+   "total_seconds": 32.44461690200001,
+   "median_latency_s": 0.5005829994999544,
+   "slowest_latency_s": 0.5695940099999461,
+   "output_tokens_per_s": 126.24590428582029,
+   "peak_gpu_memory_mb": 11823
+  },
+  {
+   "concurrent": 8,
+   "requests": 64,
+   "output_tokens": 4096,
+   "total_seconds": 7.32354610699997,
+   "median_latency_s": 0.9201168929999994,
+   "slowest_latency_s": 1.017057703999967,
+   "output_tokens_per_s": 559.2918976894231,
+   "peak_gpu_memory_mb": 11823
+  },
+  {
+   "concurrent": 32,
+   "requests": 64,
+   "output_tokens": 4096,
+   "total_seconds": 4.698620249999976,
+   "median_latency_s": 2.3133884820000503,
+   "slowest_latency_s": 2.5336350130000937,
+   "output_tokens_per_s": 871.7452745835377,
+   "peak_gpu_memory_mb": 11823
+  }
+ ],
+ "examples": [
+  {
+   "prompt": "1. e4 d5 2. Nf3 Nf6 3. Nc3 d4 4. Nb5 Nc6 5. e5 Ne4 6. d3 Nc5 7. Qd2 a6 8. Na3 Bg4 9. Be2 b5 10. Nxd4 Bxe2 11. Nxc6 Qd5 12. Nxe7 Qxg2 13. Qxe2 Qxh1+ 14. Qf1 Qxf1+ 15.",
+   "output": " Kf1 Qxf4+ 16. Ke1 Qxf2+ 17. Kf1 Bb7 18. Ke1 Qh2# 0-1\n\n\n\n</think>\n\n# **Nf6 1-0\n#"
+  },
+  {
+   "prompt": "1. e4 d6 2. d4 Nf6 3. Nc3 c6 4. Nf3 g6 5. Be2 b5 6. a3 a5 7. O-O Bb7 8. d5 b4 9. dxc6 Nxc6 10. axb4 axb4 11. Rxa8 Bxa8 12. Nd5 Nxe4 13. Be3 Bg7 14. b3 O-O 15. Nb6 Nc3 16. Qd3 Bb7 17. Re1 Ne5 18. Nxe5 Bxe5 19. Nc4 Bg7 20. Bd4 Bxd4 21. Qxd4 Qc8 22. Nb6 Qe6 23. Kf1 Nxe2 24. Rxe2 Ba6 25. Nc4",
+   "output": " Ba5 26. Rb1 Qg6 27. h3 Qb6 28. Rb4 Qe3 29. Qd1 Qf4 30. Bxe3 Rg8 31. Qd6 Re8 32."
+  },
+  {
+   "prompt": "1. d4 Nf6 2. Nc3 g6 3. e4 d6 4. Bg5 Bg7 5. Nf3 Bg4 6. Qd2",
+   "output": " Nc6 7. e5 O-O 8. d5 dxe5 9. Bxe5 Bxe5 10. dxe6 Qxe6 11. Qf4 Qe7 12. c3 Qh4 13. Nc4 B"
+  }
+ ]
+}

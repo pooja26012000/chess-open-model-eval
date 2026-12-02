@@ -1,0 +1,141 @@
+{
+ "status": "ran",
+ "server": "Ollama",
+ "gpu": "Tesla T4, 15360 MiB, 580.82.07",
+ "ollama_version": "v0.40.19",
+ "converter": "llama.cpp v1.1.0",
+ "gguf_type": "f16",
+ "gguf_gb": 1.198182688,
+ "convert_seconds": 19.73389744758606,
+ "first_request_latency_s": 83.26493039799993,
+ "model_load_seconds": 61.410840902,
+ "gpu_memory_before_server_mb": 0,
+ "ollama_model_memory": {
+  "total_bytes": 1337993461,
+  "gpu_bytes": 1337993461,
+  "gpu_share": 1.0
+ },
+ "settings": {
+  "max_tokens": 64,
+  "temperature": 1.0,
+  "top_k": 10,
+  "top_p": 1.0,
+  "min_p": 0.0,
+  "repeat_penalty": 1.0,
+  "context": 1024,
+  "raw": true
+ },
+ "match_check": {
+  "same": 20,
+  "total": 20,
+  "rows": [
+   {
+    "merged_model": "Qxg4",
+    "ollama": "Qxg4"
+   },
+   {
+    "merged_model": "Bxf4",
+    "ollama": "Bxf4"
+   },
+   {
+    "merged_model": "c4",
+    "ollama": "c4"
+   },
+   {
+    "merged_model": "O-O-O",
+    "ollama": "O-O-O"
+   },
+   {
+    "merged_model": "Qxg6+",
+    "ollama": "Qxg6+"
+   },
+   {
+    "merged_model": "Kd8",
+    "ollama": "Kd8"
+   },
+   {
+    "merged_model": "Qc4",
+    "ollama": "Qc4"
+   },
+   {
+    "merged_model": "Qc1",
+    "ollama": "Qc1"
+   },
+   {
+    "merged_model": "Qc1+",
+    "ollama": "Qc1+"
+   },
+   {
+    "merged_model": "Qe4",
+    "ollama": "Qe4"
+   },
+   {
+    "merged_model": "d5",
+    "ollama": "d5"
+   },
+   {
+    "merged_model": "Bb7",
+    "ollama": "Bb7"
+   },
+   {
+    "merged_model": "Bxf5",
+    "ollama": "Bxf5"
+   },
+   {
+    "merged_model": "Bg4",
+    "ollama": "Bg4"
+   },
+   {
+    "merged_model": "Qxd5",
+    "ollama": "Qxd5"
+   },
+   {
+    "merged_model": "Bg5",
+    "ollama": "Bg5"
+   },
+   {
+    "merged_model": "O-O-O",
+    "ollama": "O-O-O"
+   },
+   {
+    "merged_model": "Bxf7+",
+    "ollama": "Bxf7+"
+   },
+   {
+    "merged_model": "Qg4+",
+    "ollama": "Qg4+"
+   },
+   {
+    "merged_model": "Rxe8+",
+    "ollama": "Rxe8+"
+   }
+  ]
+ },
+ "result": {
+  "concurrent": 1,
+  "requests": 64,
+  "output_tokens": 3647,
+  "total_seconds": 36.28153472199995,
+  "median_latency_s": 0.6270483455000431,
+  "slowest_latency_s": 0.6799422589999722,
+  "full_64_token_replies": 52,
+  "median_latency_64_tokens_s": 0.6354634600000395,
+  "output_tokens_per_s": 100.51945233145216,
+  "generation_only_tokens_per_s": 108.3973369030248,
+  "peak_gpu_memory_mb": 1413
+ },
+ "examples": [
+  {
+   "prompt": "1. e4 d5 2. Nf3 Nf6 3. Nc3 d4 4. Nb5 Nc6 5. e5 Ne4 6. d3 Nc5 7. Qd2 a6 8. Na3 Bg4 9. Be2 b5 10. Nxd4 Bxe2 11. Nxc6 Qd5 12. Nxe7 Qxg2 13. Qxe2 Qxh1+ 14. Qf1 Qxf1+ 15.",
+   "output": " Kxf1 e5 16. Nd2 Bc6 17. Nc4 Be4 18. d4 exd4 19. c3 c5 20. Bd3 O-O-O 21. a3 g6 22. f4 b"
+  },
+  {
+   "prompt": "1. e4 d6 2. d4 Nf6 3. Nc3 c6 4. Nf3 g6 5. Be2 b5 6. a3 a5 7. O-O Bb7 8. d5 b4 9. dxc6 Nxc6 10. axb4 axb4 11. Rxa8 Bxa8 12. Nd5 Nxe4 13. Be3 Bg7 14. b3 O-O 15. Nb6 Nc3 16. Qd3 Bb7 17. Re1 Ne5 18. Nxe5 Bxe5 19. Nc4 Bg7 20. Bd4 Bxd4 21. Qxd4 Qc8 22. Nb6 Qe6 23. Kf1 Nxe2 24. Rxe2 Ba6 25. Nc4",
+   "output": " c5 0-1"
+  },
+  {
+   "prompt": "1. d4 Nf6 2. Nc3 g6 3. e4 d6 4. Bg5 Bg7 5. Nf3 Bg4 6. Qd2",
+   "output": " Bxf3 7. Qxf3 e5 8. Qe2 Nc6 9. O-O-O O-O 10. Kb1 Qd3 11. Qxg7+ Kxg7 12. h4 Qc3 13. Bd"
+  }
+ ]
+}

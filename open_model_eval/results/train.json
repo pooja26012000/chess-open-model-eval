@@ -1,0 +1,15 @@
+{
+ "base_dtypes": [
+  "torch.float16"
+ ],
+ "lora_dtypes": [
+  "torch.float32"
+ ],
+ "trainable_params": 10092544,
+ "train_seconds": 870.7465555667877,
+ "steps": 1307,
+ "epochs": 0.3485333333333333,
+ "first_loss": 1.4205929565429687,
+ "last_loss": 0.8286406707763672,
+ "peak_gpu_gb": 5.927574016
+}

@@ -1,0 +1,42 @@
+{
+ "status": "not run",
+ "minutes_used": 13.505384914080302,
+ "gpu": "Tesla T4, 15360 MiB, 580.82.07",
+ "versions": {
+  "sglang": "1.0.0",
+  "sglang-kernel": "0.4.11",
+  "flashinfer-python": "0.7.4",
+  "torch": "2.14.1",
+  "transformers": "5.19.0",
+  "cuda": "13.0",
+  "gpu": "Tesla T4"
+ },
+ "command": [
+  "/content/sglang-env/bin/python",
+  "-m",
+  "sglang.launch_server",
+  "--model-path",
+  "/content/merged",
+  "--served-model-name",
+  "chess",
+  "--host",
+  "127.0.0.1",
+  "--port",
+  "30000",
+  "--dtype",
+  "float16",
+  "--context-length",
+  "1024",
+  "--mem-fraction-static",
+  "0.8",
+  "--sampling-defaults",
+  "openai",
+  "--disable-radix-cache",
+  "--attention-backend",
+  "triton",
+  "--sampling-backend",
+  "pytorch"
+ ],
+ "error": "paste the error here",
+ "log_tail": "1:40] INFO:     127.0.0.1:59934 - \"POST /v1/completions HTTP/1.1\" 200 OK\n[2026-12-02 21:11:40] INFO:     127.0.0.1:59948 - \"POST /v1/completions HTTP/1.1\" 200 OK\n[2026-12-02 21:11:40] INFO:     127.0.0.1:59952 - \"POST /v1/completions HTTP/1.1\" 200 OK\n[2026-12-02 21:11:40] INFO:     127.0.0.1:59960 - \"POST /v1/completions HTTP/1.1\" 200 OK\n[2026-12-02 21:11:40] INFO:     127.0.0.1:59964 - \"POST /v1/completions HTTP/1.1\" 200 OK\n[2026-12-02 21:11:40] INFO:     127.0.0.1:59966 - \"POST /v1/completions HTTP/1.1\" 200 OK\n[2026-12-02 21:11:40] INFO:     127.0.0.1:59978 - \"POST /v1/completions HTTP/1.1\" 200 OK\n[2026-12-02 21:11:40] INFO:     127.0.0.1:59982 - \"POST /v1/completions HTTP/1.1\" 200 OK\n[2026-12-02 21:11:40] INFO:     127.0.0.1:59992 - \"POST /v1/completions HTTP/1.1\" 200 OK\n[2026-12-02 21:11:40] INFO:     127.0.0.1:60004 - \"POST /v1/completions HTTP/1.1\" 200 OK\n[2026-12-02 21:11:40] INFO:     127.0.0.1:60012 - \"POST /v1/completions HTTP/1.1\" 200 OK\n[2026-12-02 21:11:40] INFO:     127.0.0.1:60018 - \"POST /v1/completions HTTP/1.1\" 200 OK\n[2026-12-02 21:11:40] INFO:     127.0.0.1:60020 - \"POST /v1/completions HTTP/1.1\" 200 OK\n[2026-12-02 21:11:40] INFO:     127.0.0.1:60032 - \"POST /v1/completions HTTP/1.1\" 200 OK\n[2026-12-02 21:11:40] INFO:     127.0.0.1:60048 - \"POST /v1/completions HTTP/1.1\" 200 OK\n[2026-12-02 21:11:40] INFO:     127.0.0.1:60060 - \"POST /v1/completions HTTP/1.1\" 200 OK\n[2026-12-02 21:11:40] INFO:     127.0.0.1:60074 - \"POST /v1/completions HTTP/1.1\" 200 OK\n[2026-12-02 21:11:40] INFO:     127.0.0.1:60078 - \"POST /v1/completions HTTP/1.1\" 200 OK\n[2026-12-02 21:11:40] INFO:     127.0.0.1:60092 - \"POST /v1/completions HTTP/1.1\" 200 OK\n[2026-12-02 21:11:40] INFO:     127.0.0.1:60094 - \"POST /v1/completions HTTP/1.1\" 200 OK\n[2026-12-02 21:11:40] INFO:     127.0.0.1:60106 - \"POST /v1/completions HTTP/1.1\" 200 OK\n[2026-12-02 21:11:40] INFO:     127.0.0.1:60118 - \"POST /v1/completions HTTP/1.1\" 200 OK\n[2026-12-02 21:11:40] INFO:     127.0.0.1:60134 - \"POST /v1/completions HTTP/1.1\" 200 OK\n[2026-12-02 21:11:40] INFO:     127.0.0.1:60140 - \"POST /v1/completions HTTP/1.1\" 200 OK\n[2026-12-02 21:11:40] INFO:     127.0.0.1:60146 - \"POST /v1/completions HTTP/1.1\" 200 OK\n[2026-12-02 21:11:40] INFO:     127.0.0.1:60152 - \"POST /v1/completions HTTP/1.1\" 200 OK\n[2026-12-02 21:11:40 PID2389] Prefill batch, #new-seq: 1, #new-token: 127, #cached-token: 0, token usage: 0.00, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: True, input throughput (token/s): 50.26\n[2026-12-02 21:11:40 PID2389] Decode batch, #running-req: 1, #token: 149, token usage: 0.00, cuda graph: True, gen throughput (token/s): 559.28, #queue-req: 0\n[2026-12-02 21:11:41 PID2389] Decode batch, #running-req: 1, #token: 189, token usage: 0.00, cuda graph: True, gen throughput (token/s): 85.18, #queue-req: 0\n[2026-12-02 21:11:41] INFO:     127.0.0.1:55278 - \"POST /v1/completions HTTP/1.1\" 200 OK\n[2026-12-02 21:11:41 PID2389] Prefill batch, #new-seq: 1, #new-token: 215, #cached-token: 0, token usage: 0.00, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: True, input throughput (token/s): 253.18\n[2026-12-02 21:11:41 PID2389] Decode batch, #running-req: 1, #token: 254, token usage: 0.00, cuda graph: True, gen throughput (token/s): 67.45, #queue-req: 0\n[2026-12-02 21:11:42] INFO:     127.0.0.1:55282 - \"POST /v1/completions HTTP/1.1\" 200 OK\n[2026-12-02 21:11:42 PID2389] Prefill batch, #new-seq: 1, #new-token: 46, #cached-token: 0, token usage: 0.00, #running-req: 0, #queue-req: 0, #pending-token: 0, cuda graph: True, input throughput (token/s): 58.21\n[2026-12-02 21:11:42 PID2389] Decode batch, #running-req: 1, #token: 62, token usage: 0.00, cuda graph: True, gen throughput (token/s): 80.04, #queue-req: 0\n[2026-12-02 21:11:42 PID2389] Decode batch, #running-req: 1, #token: 102, token usage: 0.00, cuda graph: True, gen throughput (token/s): 86.71, #queue-req: 0\n[2026-12-02 21:11:42] INFO:     127.0.0.1:55286 - \"POST /v1/completions HTTP/1.1\" 200 OK\n"
+}
