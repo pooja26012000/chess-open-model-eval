@@ -2,7 +2,7 @@
 
 This checks whether **Qwen3 0.6B** is ready for developers to fine-tune, test and serve. It uses a chess next-move task and compares Qwen with my 1.2M-parameter chess GPT.
 
-**Every number here was measured.** Anything we didn't run is marked **not run**. Anything we measured but lost is marked **not saved**. The result files are in [`results/`](results/). For the full results, see [`README.md`](README.md). For every problem we found, see [`PROBLEM_LOG.md`](PROBLEM_LOG.md).
+**Every number here was measured.** Anything we didn't run is marked **not run**. Anything we measured but lost is marked **not saved**. The result files are in [`results/`](results/). For the full results, see [`README.md`](../README.md). For every problem we found, see [`PROBLEM_LOG.md`](PROBLEM_LOG.md).
 
 ## Verdict
 | Question | Answer |
