@@ -1,0 +1,19 @@
+{
+ "status": "ran",
+ "server": "SGLang",
+ "source": "Copied from the output Stage 4 Cell 5 printed in Colab on 2026-12-02. Cell 5 saved these results to sglang.json, but Cell 6 replaced them with a 'not run' report afterward (problem log #34). sglang.log shows the run finished: there are 284 successful POST /v1/completions requests, which matches the planned 1 + 6 + 82 + 192 + 3.",
+ "minutes_used_printed": 13.4,
+ "versions": {"sglang": "1.0.0", "sglang-kernel": "0.4.11", "flashinfer-python": "0.7.4", "torch": "2.14.1", "transformers": "5.19.0", "cuda": "13.0", "gpu": "Tesla T4"},
+ "settings": {"new_tokens": 64, "ignore_eos": true, "temperature": 1.0, "top_k": 10, "requests_per_level": 64},
+ "warmup": [
+  {"concurrent": 1, "requests": 2, "output_tokens": 128, "total_seconds": 1.6875779389999934, "median_latency_s": 0.8429369090000023, "slowest_latency_s": 0.8718177069999911, "output_tokens_per_s": 75.84834871440003, "peak_gpu_memory_mb": 12527},
+  {"concurrent": 8, "requests": 16, "output_tokens": 1024, "total_seconds": 3.196505209999941, "median_latency_s": 1.5934822659999668, "slowest_latency_s": 1.760352381999951, "output_tokens_per_s": 320.34986109095655, "peak_gpu_memory_mb": 12561},
+  {"concurrent": 32, "requests": 64, "output_tokens": 4096, "total_seconds": 9.589211099000067, "median_latency_s": 4.772027995499968, "slowest_latency_s": 4.806076133000033, "output_tokens_per_s": 427.14671287475545, "peak_gpu_memory_mb": 12825}
+ ],
+ "results": [
+  {"concurrent": 1, "requests": 64, "output_tokens": 4096, "total_seconds": 51.06086067399997, "median_latency_s": 0.7898110395000231, "slowest_latency_s": 0.9409811600000921, "output_tokens_per_s": 80.21799761956756, "peak_gpu_memory_mb": 12825},
+  {"concurrent": 8, "requests": 64, "output_tokens": 4096, "total_seconds": 13.305290588000048, "median_latency_s": 1.6563034700000117, "slowest_latency_s": 1.8102227869999297, "output_tokens_per_s": 307.84746660806906, "peak_gpu_memory_mb": 12825},
+  {"concurrent": 32, "requests": 64, "output_tokens": 4096, "total_seconds": 16.482002237000074, "median_latency_s": 8.222968664000007, "slowest_latency_s": 11.692702651000104, "output_tokens_per_s": 248.5134961822164, "peak_gpu_memory_mb": 12825}
+ ],
+ "not_available": "The startup time measured by the notebook, the first request time, the 'Server ready' line and the example replies were in sglang.json, which was replaced. They aren't in the pasted output."
+}

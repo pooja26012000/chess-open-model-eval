@@ -1,0 +1,4599 @@
+{
+ "gpu": "Tesla T4, 15360 MiB",
+ "versions": {
+  "torch": "2.14.1+cu130",
+  "transformers": "5.22.1",
+  "peft": "0.21.2",
+  "trl": "1.19.0",
+  "accelerate": "1.15.0",
+  "datasets": "4.8.5",
+  "chess": "1.11.2"
+ },
+ "qwen": "Qwen/Qwen3-0.6B",
+ "qwen_revision": "c1899de289a04d12100db370d81485cdf75e47ca",
+ "gpt_checkpoint": "gpt_final.pt; 10K steps based on download time and loss, not proven",
+ "sampling": {
+  "top_k": 10,
+  "temperature": 1.0,
+  "new_tokens": 12,
+  "first_seed": 0
+ },
+ "gpt_train_loss_check": 2.785134434700012,
+ "training": {
+  "base_dtypes": [
+   "torch.float16"
+  ],
+  "lora_dtypes": [
+   "torch.float32"
+  ],
+  "trainable_params": 10092544,
+  "train_seconds": 870.7465555667877,
+  "steps": 1307,
+  "epochs": 0.3485333333333333,
+  "first_loss": 1.4205929565429687,
+  "last_loss": 0.8286406707763672,
+  "peak_gpu_gb": 5.927574016
+ },
+ "results": [
+  {
+   "model": "my_gpt",
+   "positions": 300,
+   "legal": 159,
+   "legal_rate": 0.53,
+   "legal_rate_95ci": [
+    0.47349920136870094,
+    0.585742192831435
+   ],
+   "statuses": {
+    "legal": 159,
+    "illegal": 132,
+    "ambiguous": 1,
+    "not_a_move": 8
+   },
+   "human_matches": 43,
+   "eval_seconds": 32.670624017715454,
+   "rows": [
+    {
+     "prediction": "Kg1",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bxc4",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bxf3",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "O-O",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "d5",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qh4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bg3",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "a4",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "h5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "dxc5",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "f5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nf3",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bxe4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bxd5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Kg2",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qxc5+",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Kh2",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "cxd6",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "e5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "1-0 1. d4 c6 2. c4 d5 3. c5 f5 4. Nc3",
+     "status": "not_a_move",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bd6",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nbd7",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Ne5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "c5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Rxb2",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Ne2",
+     "status": "ambiguous",
+     "matches_human": false
+    },
+    {
+     "prediction": "1-0 1. d4 Nf6 2. c4 e6 3. Nc3 d5 4. Nf3",
+     "status": "not_a_move",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qf1+",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Kh4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "c6",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "1-0 1. g3 d5 2. Bg2 e6 3. d3 f5 4. Nf3",
+     "status": "not_a_move",
+     "matches_human": false
+    },
+    {
+     "prediction": "a3",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Rb1",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "Rhg1",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "a6",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Kf5",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "exd4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Ng4+",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Rxf4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nxc3",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "O-O",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "h3",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "f4",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qa3",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "b4",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "Be2",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Rxc7",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Rfe1",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "O-O",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Rd1",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bxh4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Kf2",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "d4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Rfe1",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Kg2",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Ne8",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nc3",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "f4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qxg5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "O-O",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Ne6",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qxf6",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "O-O",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "b6",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "g3",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "axb5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qd3",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Be2",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "dxc4",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "Rb1",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "cxd5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nf3",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "g6",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Kf3",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Ke6",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "f5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Kh8",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "Be3",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "g5",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Kxe2",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Rxf2",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Ba6",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "O-O",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "cxd4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Kg7",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Rd7",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qxf5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qd1",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "e4",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Rfb8",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qf3+",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Rh1",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bxf6",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bd6",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bb5",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "hxg5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bxf6",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Kf7",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "O-O",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "Qd7",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "exf6",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Ng5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Kb8",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "b5",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "d5",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "exd5",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "Bxc6",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "O-O",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "Qxe7",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nf6",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bd6",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bxe4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Kh1",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "Nc3",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bf5",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Kh1",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "b6",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "1-0 1. Nf3 e6 2. g3 Be7 3. Bg2 d5 4. d3",
+     "status": "not_a_move",
+     "matches_human": false
+    },
+    {
+     "prediction": "O-O",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "exd5",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nxf5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "exd5",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "Nc3",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "h6",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "O-O",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "hxg4",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "g5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nxb7",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nbd7",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "Qxe7",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "dxc5",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qf8+",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qc6",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Rxf5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "a3",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "g5",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bb2",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "Ng5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "O-O-O",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Rg8",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "cxd5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qe4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "axb4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "g4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bc5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bxe4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "cxd4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nxd7",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Re8",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qxd2",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "b4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Rh8",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "h6",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Kb1",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "Nd7",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "fxe5",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qa4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nxg3+",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "e5",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "dxc5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "f4",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "f4",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "c6",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bxe4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qd7",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Rc2",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Rad8",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "cxd4",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Ne5",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qf6+",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "c4",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Kf5",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "O-O",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bc8",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "f5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qxd4",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nd4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bxe6",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nf6",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nh5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "g4",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "exf6",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "O-O",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "Rhg1",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "f5",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nd2",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qxf6",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "b3",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "f3",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "1-0 1. e4 c5 2. Nf3 Nc6 3. c3 e6 4. d4",
+     "status": "not_a_move",
+     "matches_human": false
+    },
+    {
+     "prediction": "f4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "axb5",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "Qf3",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "g5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nxe5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Ke6",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Kh8",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "O-O",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "e5",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nxd4",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "Qh4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "f5",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bd6",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Kc2",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Kxf7",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "cxd4",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Ke3",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "Qxd4",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "d4",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "b4",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "1-0 1. e4 Nf6 2. Nc3 e6 3. f4 c5 4. g3",
+     "status": "not_a_move",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bb2",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Kb7",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "Rxa7",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "c4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bc8",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Be7",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "Ne5",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Re2",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "O-O",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Kh1",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nc3",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "cxd4",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "Kxd6",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "Kd8",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "c4",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "f4",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Rxe1",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bxd4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nxe5",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "Nc4",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bg4",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Rhg1",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nbd2",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "f6",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Kb1",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Ne7",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nc3",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qa5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Be3",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Kf3",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nf3",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Rad1",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nbd2",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "Rac8",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bd3",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Ne5",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "1-0 1. c4 e5 2. d4 d6 3. dxe5 dxe5 4. Nf3",
+     "status": "not_a_move",
+     "matches_human": false
+    },
+    {
+     "prediction": "h4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nbd2",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bxf3",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "cxd5",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "O-O",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "c4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "a4",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "O-O",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bg5",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "Kf3",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Kf2",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "cxd3",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "Rxe5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Kh1",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Be7",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "h3",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Be3",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "a6",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Ne7+",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Kxd2",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "a4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "dxe4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bd7",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qe2",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "O-O",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "Bg4",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Kd1",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Kg7",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nxe4",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Rxf2",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "g4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "c3",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Rc1",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Kf2",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qxe2+",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "Bxf4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "a5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "1-0 1. c4 Nf6 2. Nc3 g6 3. g3 Bg7 4. Bg2",
+     "status": "not_a_move",
+     "matches_human": false
+    },
+    {
+     "prediction": "g5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Kb1",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Kf7",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "c5",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Rae1",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bxf5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "f6",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Rxh5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Rg7",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "dxc4",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "hxg6",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "Re8",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "f5",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bxf5",
+     "status": "legal",
+     "matches_human": true
+    }
+   ]
+  },
+  {
+   "model": "base_qwen",
+   "positions": 300,
+   "legal": 72,
+   "legal_rate": 0.24,
+   "legal_rate_95ci": [
+    0.1951523988530105,
+    0.29142218474581205
+   ],
+   "statuses": {
+    "legal": 72,
+    "illegal": 211,
+    "ambiguous": 0,
+    "not_a_move": 17
+   },
+   "human_matches": 4,
+   "eval_seconds": 148.84174871444702,
+   "rows": [
+    {
+     "prediction": "a3",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bc4",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "e5",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qg3",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nc6",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bxe5",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qg1",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nc2",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nf1",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qh8",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qb7",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qh8",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nh3",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bxf6",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Kc8",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Rf7",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bb1",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qb5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "d4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nf6",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nc5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Rg7",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qf1",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "a6",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Rxf1",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "g4",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qg1+",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qh6",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "a4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "f4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nf2",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "e5",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bxb2",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Rf8",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nc3",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Rd3",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "b5",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qg5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Rxd4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "...",
+     "status": "not_a_move",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bb3",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qa2",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Kf6",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qxb3",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "O-O",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "b4",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qc6",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nf1",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "a6",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nc3",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bf7",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "e4",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "Nxc4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "a4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qh5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "12.",
+     "status": "not_a_move",
+     "matches_human": false
+    },
+    {
+     "prediction": "d4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Rf5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "...",
+     "status": "not_a_move",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nf3",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "h4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "h6",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nc6",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "b5",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "a4",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Kb6",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qe8",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "a4",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qh5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "c4",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "h4",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "b4",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "...",
+     "status": "not_a_move",
+     "matches_human": false
+    },
+    {
+     "prediction": "Kc2",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "h6",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qh7",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qf7",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Rb4",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Rb1",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Kc2",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nc6",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "...",
+     "status": "not_a_move",
+     "matches_human": false
+    },
+    {
+     "prediction": "Rf2",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Kf7",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Rf7",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Kf7",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "a4",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bb5",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qh3",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qc8",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qf3",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qe6",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "Qb1",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "g6",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "e4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qxg5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "g6",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Kf7",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bh5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bf8",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Kf8",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qh5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nxe5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qg2",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "c4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nxe5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nc5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "a4",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "9.",
+     "status": "not_a_move",
+     "matches_human": false
+    },
+    {
+     "prediction": "c5",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "7.",
+     "status": "not_a_move",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nf4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qh3",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "a4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "exd3",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Ne2",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "g7",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nxc4",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "b4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "g4",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Rfd8",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "d4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "g6",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "c6",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qb3",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "a4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "b6",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Rd4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "a5",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qh5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "g4",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qh8",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "+",
+     "status": "not_a_move",
+     "matches_human": false
+    },
+    {
+     "prediction": "f7",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "b3",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "h5",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "c2",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "b3",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "c6",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Rg8",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qb3",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nxe4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qf6",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nc6",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "h6",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nxe5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bb6",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qd5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bc3",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nf6",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qb1",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "19.",
+     "status": "not_a_move",
+     "matches_human": false
+    },
+    {
+     "prediction": "a5",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nf3",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Kc7",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "f7",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Rb8",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Kh2",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bb7",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bc4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bxf8",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Rb8",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qxh5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nc6",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qh4",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qa3",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "d5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bb8",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qa5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qg8+",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qh4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Rg3",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qb8",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qb6",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Rgb7",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nf3",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bf8",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Rb1",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qxg5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nf7",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nc4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "h6",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qg3",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bh5+",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nc6",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "h4",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qxf6",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qg2",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nc4",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nc4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bb7",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "a6",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "a4",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nh5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bf5",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Kf8",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Kh8",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "g3",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "h3",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bb3",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Rd3",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "b3",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "h6",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qb6",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nxf7",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "8.",
+     "status": "not_a_move",
+     "matches_human": false
+    },
+    {
+     "prediction": "Rf2",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Rb8",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "e3",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "c4",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Kf7",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "e5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qc6",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Rb8+",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bxg4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "a3",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "b5",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "c3",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qc1",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "h4",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "b6",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "a3",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nxe3",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Kf4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Kc7",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nxf3",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "e4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Rf1",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Kc7",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nc6",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "a5",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "d3",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nxf4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nf3",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nc4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nc6",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qa8",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qb3",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "e6",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qh6",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Rdb3",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "...",
+     "status": "not_a_move",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nf3",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nc4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "h6",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "b6",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "a4",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "+",
+     "status": "not_a_move",
+     "matches_human": false
+    },
+    {
+     "prediction": "b1",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Rb1",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "h6",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nf3",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "e5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nc7",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Rb8",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "12.",
+     "status": "not_a_move",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bxd4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "g6",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qh1",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "h4",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qf6",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qxf7",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "1.",
+     "status": "not_a_move",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qc4",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "cxb4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qd7",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qa6",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Ng3",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Rd8",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Rfd8",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Kb8",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qh5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bc6",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "9.",
+     "status": "not_a_move",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qb3",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Rf8",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "c3",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Rxd4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qh4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qa5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nb5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Re1",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qh2",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bxf4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Rxg4",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qf2",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "...",
+     "status": "not_a_move",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qc2",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Kf5",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "a6",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nc4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "h6",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nc6",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Rf1",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "...",
+     "status": "not_a_move",
+     "matches_human": false
+    },
+    {
+     "prediction": "b5",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nxf6",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nf3",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "c4",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "gxf7",
+     "status": "illegal",
+     "matches_human": false
+    }
+   ]
+  },
+  {
+   "model": "tuned_qwen",
+   "positions": 300,
+   "legal": 157,
+   "legal_rate": 0.5233333333333333,
+   "legal_rate_95ci": [
+    0.46687729355961566,
+    0.5791993463738232
+   ],
+   "statuses": {
+    "legal": 157,
+    "illegal": 130,
+    "ambiguous": 4,
+    "not_a_move": 9
+   },
+   "human_matches": 33,
+   "eval_seconds": 277.2289779186249,
+   "rows": [
+    {
+     "prediction": "Nxf1",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qg4",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "O-O",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "b5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nxe2+",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qc2",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nc3",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "a4",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "Qd1+",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "bxc5",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "Qg6+",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qc1",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Rxe4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "c3",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Kf1",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bc6",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qh6+",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Rxf4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "f6",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nxe4",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "d6",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "O-O",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qb2",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Rc6",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qc5",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nf3",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qa3",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qe2#",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Ke5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "dxc4",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qxe4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "b3",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qd3",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qe3",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nc6",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bxf3+",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nh5",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Rg5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "R3e7",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qf6",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qd2",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "b4",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "Ke4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qb4",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Be3",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bg5",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "Nxc4",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bxf8",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nxd3",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Rb2",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "1-0",
+     "status": "not_a_move",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qb3",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bb4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "f4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qc2",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "a5",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nb6",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Rf6",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Kg8",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "Ne7",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "f5",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qxf6",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "a4",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "f5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nd4",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "axb5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qg4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "O-O",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "dxc4",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "e4",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "Bxe4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bh4",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "Nb4",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Ke1",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Kc7",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "Bxg2",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Kh8",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "Bf3",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bf5",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Ke2",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nf4",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "Rc8",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bg7",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qxd4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "h6",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Rb8",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bg6",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nf3",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "c5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nc6",
+     "status": "ambiguous",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qa1+",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qg5",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bxf6",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qc5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Be2",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qh4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bxf6",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "g5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nxe4",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bb7",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "Rxf1",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nd7",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bg7",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Ne4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Ne8",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qxd5",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "+",
+     "status": "not_a_move",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bh4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bxe7",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "O-O",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bd7",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "dxe4",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "Qxe3",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "b4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "a6",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Kg2",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bg4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "+",
+     "status": "not_a_move",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bd2",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "exd5",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Rxa7",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nb8",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nc3",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "d4",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qb6",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "f4",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "f5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nxb6",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bg4",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qxe7",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bb5",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qe7#",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Rd6",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "exf5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "a3",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "O-O-O",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bb2",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "Ne4",
+     "status": "ambiguous",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qd8",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "+",
+     "status": "not_a_move",
+     "matches_human": false
+    },
+    {
+     "prediction": "exd6",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "c5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "O-O",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "g4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qd6",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qc2",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "g4",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "+",
+     "status": "not_a_move",
+     "matches_human": false
+    },
+    {
+     "prediction": "d4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Rxf2",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qd4",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qh8",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bxg1",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Kb1",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "Qg4",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qxe5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "fxg6+",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "Qxf4",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "c5",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "e4",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qe5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qe3",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Ne5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bxe4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bc5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Ra7#",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nc6",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "a5",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Ne7",
+     "status": "ambiguous",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qe4+",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qc2",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Kg7",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "O-O",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qf5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Kg7",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qxd4+",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Be4",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Kf7",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bxb2",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qd7",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bd2",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "Bg5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "O-O-O",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "f3",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "c6",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nd2",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qb1",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Rb1",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "O-O-O",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "Qg7",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Ne2",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "cxb5",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nf3",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "g5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qh4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Ke6",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qxf3",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nc6",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bd3",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nxd4",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "Rxg8+",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bg5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qxh1+",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Kc2",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Kxf7",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "cxd4",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "fxe4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bxd4",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "d3",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "Qc5",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Kf6",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bb2",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qxe8",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Rb6+",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qxc6",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nxc6",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "O-O",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bf4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qb6",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "d4",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "e5",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Rfe1",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "O-O",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "+",
+     "status": "not_a_move",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qxe5+",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nd4+",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "f4",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "+",
+     "status": "not_a_move",
+     "matches_human": false
+    },
+    {
+     "prediction": "c6+",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Be4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "axb4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bb4",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bxg7",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bxf6",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "f6",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "e5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "a6",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Ne5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bf5",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "h3",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "Kf2",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "c5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "c4",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "c3",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qd6",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "f4",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bg5",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "+",
+     "status": "not_a_move",
+     "matches_human": false
+    },
+    {
+     "prediction": "e5",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "dxe6",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bxf3",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "exd5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "O-O",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "a6",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Rg8#",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "O-O-O",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bb5+",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Rd4",
+     "status": "ambiguous",
+     "matches_human": false
+    },
+    {
+     "prediction": "Rd2",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "Qxd3",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "+",
+     "status": "not_a_move",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nd4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "O-O",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qxg6",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bd2",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qd6",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qe6+",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "a4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "b4",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nf6",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bg1",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qd2",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "O-O",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "Nc6",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qh3",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bg4",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "fxe3",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Rxf2",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qe2",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Kd2",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bg2",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "h4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qxe2+",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "Qe6",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "g5",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qe5",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nd4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Ka1",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "Ke5",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Be7",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Rb1",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "h4",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bxf3",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Nc4",
+     "status": "illegal",
+     "matches_human": false
+    },
+    {
+     "prediction": "g5",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "dxc4",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "hxg6",
+     "status": "legal",
+     "matches_human": true
+    },
+    {
+     "prediction": "d5",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Qf6",
+     "status": "legal",
+     "matches_human": false
+    },
+    {
+     "prediction": "Bg4",
+     "status": "illegal",
+     "matches_human": false
+    }
+   ]
+  }
+ ]
+}
